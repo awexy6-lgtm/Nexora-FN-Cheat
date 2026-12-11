@@ -1,0 +1,5 @@
+ADDED|0.1.0|2026-12-11|Projektstruktur, Speicher-Reader und Noxaro-Loader angelegt
+OFFSET|0.1.1|2026-12-11|Header globals.h, items.h, accessors.h und generated.h eingebunden
+FIXED|0.1.2|2026-12-11|Zugriff auf Struct-Groesse in der Engine-Logik korrigiert
+UI|0.1.3|2026-12-11|Noxaro DX11-Overlay-Zustand und Debug-Konsole integriert
+ONLINE|0.1.4|2026-12-11|WinHTTP-Manifest-Check und Changelog-Anzeige im Noxaro-Loader ergaenzt
